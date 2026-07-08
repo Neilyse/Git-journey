@@ -1,1 +1,8 @@
-hii
+Branching & History
+While working on a feature, you made many small commits such as "fix", "fix2", and "wip". 
+Before merging into main, you want them to appear as one clean commit. 
+Which Git feature allows you to combine multiple commits into a single commit?
+
+You created a feature branch three weeks ago.
+ Since then, other developers have added many commits to main.
+  Before finishing your work, you want your branch to include the latest changes from main.
